@@ -1,6 +1,6 @@
 let player = {
-    name: "Per",
-    chips: 145 
+    name: "Player" ,
+    chips: 100  
 }
 let playerEl = document.getElementById("player-el")
 playerEl.textContent = player.name + ": $" + player.chips
@@ -23,12 +23,17 @@ let messageEl = document.getElementById("message-el")
 let sumEl = document.getElementById("sum-el")
 let cardsEl = document.getElementById("cards-el")
 function startGame() {
-isAlive = true
+    isAlive = true
+    hasBlackJack = false
 let firstCard = card()
 let secondCard = card()
 cards = [firstCard, secondCard]
 sum = firstCard + secondCard
     renderGame()
+} 
+function showWelcome() {
+    player.name = document.getElementById("name-input").value 
+    playerEl.textContent = player.name + ": $" + player.chips
 }
 function renderGame() {
 if (sum < 21) {
@@ -36,9 +41,13 @@ if (sum < 21) {
 }else if (sum === 21) {
     message = "Wohoo! You've got Blackjack!"
     hasBlackJack = true
+    addChips()
+      playerEl.textContent = player.name + ": $" + player.chips
 }else {
     message = "You're out of the game!"
     isAlive = false
+    addChips()
+      playerEl.textContent = player.name + ": $" + player.chips
 }
 messageEl.textContent = message
 sumEl.textContent = "Sum: " + sum
@@ -55,5 +64,13 @@ function  newCard() {
     cards.push(nCard)
     
     renderGame()
+    }
 }
+function addChips() {
+    if (hasBlackJack) {
+        player.chips += 100
+    } else if (!isAlive) {
+        player.chips -= 50
+    }
 }
+

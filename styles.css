@@ -36,3 +36,11 @@ button {
   flex-direction: column; /* stack vertically */
   gap: 10px; /* space between buttons */
 }
+input {
+    width: 200px;
+    height: 40px;
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
