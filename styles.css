@@ -32,9 +32,8 @@ button {
 }
 .button-container {
   align-items: center;
-    display: flex;
-  flex-direction: column; /* stack vertically */
-  gap: 10px; /* space between buttons */
+    display: flex; /* stack vertically */
+  flex-direction: column;
 }
 input {
     width: 200px;
@@ -43,4 +42,11 @@ input {
     padding: 5px 10px;
     border-radius: 8px;
     border: 1px solid #ccc;
+}
+.row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+    flex-wrap: nowrap;
 }

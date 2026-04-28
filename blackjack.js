@@ -73,4 +73,13 @@ function addChips() {
         player.chips -= 50
     }
 }
+function cashOut() {
+    if (isAlive === true) {
+        player.chips += 50
+        playerEl.textContent = player.name + ": $" + player.chips
+        isAlive = false
+        message = "You cashed out with $" + player.chips
+        messageEl.textContent = message
+    }
 
+}
