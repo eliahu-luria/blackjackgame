@@ -1,0 +1,38 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgb(47, 99, 47);
+    background-size: cover;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: x-large;
+}
+h1{
+    
+    color: goldenrod;
+}
+#massage-el{
+    font-style: italic;
+}
+button {
+    text-align: center;
+    color: #016f32; 
+    width: 175px;
+    height: 75px;
+    background-color: goldenrod;
+
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+
+    border: black solid 2px;
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+.button-container {
+  align-items: center;
+    display: flex;
+  flex-direction: column; /* stack vertically */
+  gap: 10px; /* space between buttons */
+}
